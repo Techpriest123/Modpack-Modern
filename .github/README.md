@@ -1,4 +1,12 @@
+A modified version of TFG-Modern modpack by TerraFirmaGreg-Team.
 
+Adds support for mods I personally like.
+
+Mostly vibecoded.
+
+Original description:
+
+<hr>
 
 <div align="center">
   <h1>TerraFirmaGreg - Modern</h1>
