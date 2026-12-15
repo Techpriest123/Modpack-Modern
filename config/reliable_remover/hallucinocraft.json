@@ -1,0 +1,12 @@
+[
+	{
+		"action": "remove",
+		"items": ["hallucinocraft:morphine_bottle", "hallucinocraft:opium_bottle_0", "hallucinocraft:opium_bottle_1", "hallucinocraft:opium_bottle_2", "hallucinocraft:opium_bottle_3", "hallucinocraft:soul_concentrate", "hallucinocraft:soul_rester_bottle", "hallucinocraft:soul_wrencher_bottle", "hallucinocraft:dmt",
+		"hallucinocraft:orangesunshine_blotter", "hallucinocraft:orangesunshine_bottle", "hallucinocraft:lsd_blotter", "hallucinocraft:lsd_bottle", "hallucinocraft:cocaine_dust", "hallucinocraft:peyote_joint", "hallucinocraft:ecstasy", "hallucinocraft:dmt_5_meo", "hallucinocraft:cocaine_powder",
+		"hallucinocraft:cocaine_rock", "hallucinocraft:unbrewed_coca_tea", "hallucinocraft:coca_tea", "hallucinocraft:cannabis_joint", "hallucinocraft:unbrewed_cannabis_tea", "hallucinocraft:cannabis_tea", "hallucinocraft:cannabis_cigar", "hallucinocraft:hash_muffin", "hallucinocraft:cigarette",
+		"hallucinocraft:tobacco_cigar", "hallucinocraft:red_pill", "hallucinocraft:syringe", "hallucinocraft:cocaine_syringe", "hallucinocraft:morphine_syringe", "hallucinocraft:soul_rester_syringe", "hallucinocraft:soul_wrencher_syringe", "hallucinocraft:bong", "hallucinocraft:bucket/wort",
+		"hallucinocraft:bucket/tequila", "hallucinocraft:bucket/soul_rester", "hallucinocraft:bucket/morphine", "hallucinocraft:bucket/opium", "hallucinocraft:bucket/coca_tea", "hallucinocraft:bucket/unbrewed_coca_tea", "hallucinocraft:bucket/cannabis_tea", "hallucinocraft:bucket/unbrewed_cannabis_tea",
+		"hallucinocraft:bucket/coffee", "hallucinocraft:bucket/soul_wrencher", "hallucinocraft:devices/alembic", "hallucinocraft:devices/condenser", "hallucinocraft:airlock", "hallucinocraft:fermenting_bottle", "hallucinocraft:shroom_stew", "hallucinocraft:seeds/flax", "hallucinocraft:flax", 
+		"hallucinocraft:flax_fiber", "hallucinocraft:cotton_cloth", "hallucinocraft:cotton_yarn", "hallucinocraft:cotton", "hallucinocraft:linen_fabric"]
+    }
+]

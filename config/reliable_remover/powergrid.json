@@ -1,0 +1,15 @@
+[
+	{
+		"action": "remove",
+		"items": [
+			"powergrid:resistor",
+			"powergrid:diode",
+			"powergrid:capacitor",
+			"powergrid:zinc_sheet",
+			"powergrid:magnet",
+			"powergrid:empty_circuit",
+			"powergrid:acid_bucket",
+			"powerplantgrid:rubber_planks", "powerplantgrid:sulfur_dust", "powerplantgrid:rubber_sheet", "powerplantgrid:rubber", "powerplantgrid:tree_tap", "powerplantgrid:rubber_sapling", "powerplantgrid:rubber_leaves", "powerplantgrid:electrolyzer", "powerplantgrid:wire_mill", "powerplantgrid:rolling_mill", "powerplantgrid:rubber_wood", "powerplantgrid:rubber_log", "powerplantgrid:stripped_rubber_wood", "powerplantgrid:stripped_rubber_log", "powerplantgrid:gold_rod", "powerplantgrid:copper_rod", "powerplantgrid:iron_rod", "powergrid:conductive_casing", "powergrid:copper_plating", "powergrid:copper_plating_stairs", "powergrid:copper_plating_slab"
+		]
+	}
+]
