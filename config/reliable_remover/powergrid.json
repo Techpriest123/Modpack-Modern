@@ -2,6 +2,7 @@
 	{
 		"action": "remove",
 		"items": [
+			"powergrid:wire_cutter",
 			"powergrid:resistor",
 			"powergrid:diode",
 			"powergrid:capacitor",

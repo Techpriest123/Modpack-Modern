@@ -4,7 +4,7 @@
 global.PG_CFG = {
 	gtParallels: true, createParallels: true,
 	removeGTWires: true, removeGTCables: true, removeGTCablesMod: false,
-	restoreCircuitComponents: true,
+	restoreCircuitComponents: false, // PG parts removed via reliable_remover -> use GTCEu components
 	porcelainTemp: 1399, glassTemp: 1250
 };
 

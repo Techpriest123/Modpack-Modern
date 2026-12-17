@@ -22,8 +22,6 @@ ServerEvents.tags('item', function (event) {
 
 	// note 3: GT wire cutters can cut PG wires
 	event.add('powergrid:wire_cutters', '#forge:tools/wire_cutters');
-	event.add('powergrid:wire_cutters', 'powergrid:wire_cutter');
-	event.add('forge:tools/wire_cutters', 'powergrid:wire_cutter');
 
 	event.add('forge:wires/copper', 'powergrid:wire', 'powergrid:insulated_copper_wire');
 	event.add('forge:wires/gold', 'powergrid:golden_wire');

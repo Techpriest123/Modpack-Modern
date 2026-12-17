@@ -83,9 +83,6 @@ ServerEvents.recipes(function (event) {
 	event.remove({ id: 'powergrid:crafting/grounding_rod' });
 	SG(event, 'powergrid:grounding_rod', ['P', 'I', 'I'], { P: cuPlate, I: '#forge:rods/copper' }, 'tfg:pg/shaped/grounding_rod');
 
-	event.remove({ id: 'powergrid:crafting/wire_cutter' });
-	SG(event, 'powergrid:wire_cutter', ['IS', ' I'], { I: ironPlate, S: '#forge:tools/screwdrivers' }, 'tfg:pg/shaped/wire_cutter');
-
 	event.remove({ id: 'powergrid:crafting/voltage_gauge' });
 	S(event, 'powergrid:voltage_gauge', ['C', 'c', 'A'], { C: compass, c: 'powergrid:copper_coil', A: casing }, 'tfg:pg/shaped/voltage_gauge');
 
@@ -102,8 +99,9 @@ ServerEvents.recipes(function (event) {
 		type: 'create:mechanical_crafting', acceptMirrored: true,
 		pattern: [' ICI ', 'CMSMC', ' ICI ', '  E  '],
 		key: {
-			I: { tag: 'gtceu:steel_plate' }, C: { item: 'powergrid:copper_coil' },
+			I: { tag: 'forge:plates/steel' }, C: { item: 'powergrid:copper_coil' },
 			M: (magnet.charAt(0) === '#' ? { tag: magnet.substring(1) } : { item: magnet }),
+			S: { item: 'create:shaft' }, E: { item: glassTube }
 		},
 		result: { item: 'powergrid:electric_motor' }
 	}, 'tfg:pg/mech/electric_motor');

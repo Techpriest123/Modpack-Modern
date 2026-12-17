@@ -83,7 +83,7 @@ ServerEvents.recipes(function (event) {
 		['neon_bulb', ['#forge:glass', '#forge:dusts/glowstone', ironPlate]],
 		['thyratron', ['powergrid:heavy_wire_connector', 'minecraft:ender_pearl', ironPlate]],
 		['lv_light_bulb', ['3x #forge:glass_panes', '#minecraft:coals', ironPlate]],
-		['factory_light', [ironPlate, 'gtceu_steel_ingot', '#forge:glass_panes']],
+		['factory_light', [ironPlate, 'gtceu:steel_ingot', '#forge:glass_panes']],
 		['light_fixture', [ironPlate, zincPlate, 'powergrid:pins']],
 		['growth_lamp', ['4x #forge:glass_panes', '#forge:gems/quartz', 'powergrid:iron_wire', ironPlate]]
 	];
