@@ -38,3 +38,9 @@ dismantler.block_blacklist:
 - ae2:chipped_budding_quartz
 - ae2:damaged_budding_quartz
 - lootr:lootr_chest
+
+# --- Auto-added missing keys ---
+#  Dimension IDs where the Energy Analyzer will NOT link machines.
+#  Leave empty to allow all dimensions.
+#  Example: - minecraft:the_nether, - custom:custom_dimension
+energy_analyzer.dimension_blacklist:

@@ -53,6 +53,9 @@
 		[types.wood_type.wan_ancient_beasts]
 			ginkgo = true
 
+		[types.wood_type.powerplantgrid]
+			rubber = true
+
 	[types.leaves_type]
 
 		[types.leaves_type.gtceu]
@@ -65,6 +68,9 @@
 			amber_ginkgo = true
 			verdant_ginkgo = true
 
+		[types.leaves_type.powerplantgrid]
+			rubber = true
+
 #Disables specific entries
 [entries]
 
@@ -73,4 +79,9 @@
 		[entries.wood_type.create]
 			window_pane = true
 			window = true
+
+		[entries.wood_type.kaleidoscope_cookery]
+			table = true
+			cook_stool = true
+			chair = true
 

@@ -1,0 +1,33 @@
+
+[Performance]
+	#Looking for the Simple/ Performance Models Config? This config was removed in 4.0, and is now replaced by an official resource pack. You can find it under the name "Livestock Overhaul: Performance Pack" by DragN0007.
+	#The distance at which unnecessary bones are un-rendered from O-Animals to improve performance.
+	"Unnecessary Bone Cull Distance" = 1024.0
+	#The distance at which unnecessary layers are un-rendered from O-Animals to improve performance.
+	"Unnecessary Layer Cull Distance" = 2048.0
+	#Should animal rendering/ cubes be hidden when they're behind solid walls/ unseen? Does not affect actual mechanics/ entity loading.
+	"Cull Bodies When Hidden" = true
+	#If you're having a lot of trouble running O-Animals, even after trying the "Livestock Overhaul: Performance Pack", you can use these layer disabler configs as a last resort to gain more FPS.
+	#Disable animal marking/ body layers?
+	"Disable Marking Layers" = false
+	#Disable animal tack, cosmetic & armor layers?
+	"Disable Tack & Cosmetic Layers" = false
+
+[GUI]
+	#Should coats, markings, speed, jump strength and health show up on certain O-Mount GUIs?
+	"Mount GUI Extras" = true
+	#Should the sprint timer render on equines? *Note that this does not disable the mechanic itself, just the visual timer.
+	"Visual Horse Sprint Timer" = false
+	#Should the sprint HUD render on equines? *Note that this does not disable the mechanic itself, just the visual bar.
+	"Visual Horse Sprint HUD" = true
+	#X location value for the Sprint HUD. Default is 92.
+	"Horse Sprint HUD X Location" = 92
+	#Y location value for the Sprint HUD. Default is 52.
+	"Horse Sprint HUD Y Location" = 52
+	#Should text that states the gender of an O-Mount render along with the colored dot?
+	"Visual Accessibility Gender Text" = false
+
+["Cosmetic Preferences"]
+	#Should Brand Tags render on animals that have been tagged?
+	"Render Brand Tags" = true
+

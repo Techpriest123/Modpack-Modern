@@ -1366,7 +1366,16 @@
 			dependencies: ["0FB8FD84B13F10C6"]
 			description: ["{quests.stone_age.nutrition.desc}"]
 			guide_page: "tfg:field_guide tfg:cooking/food_and_water"
-			icon: "minecraft:apple"
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"tfc:food": {
+						creationDate: 6000L
+						traits: [ ]
+					}
+				}
+				id: "minecraft:apple"
+			}
 			id: "749B3C8698D34E91"
 			shape: "circle"
 			size: 1.5d

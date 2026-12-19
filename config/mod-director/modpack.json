@@ -6,7 +6,7 @@
         "height": 32
     },
     "uiTheme": "intellij-dark",
-    "localVersion": "DEV",
+    "localVersion": "0.13.21",
     "requiresRestart": false,
     "checkStopModReposts": false,
     "pakku": {

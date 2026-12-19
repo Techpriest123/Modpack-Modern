@@ -1,162 +1,188 @@
 {
-    "configVersion": 2,
-    "blockCategories": [
+  "configVersion": 2,
+  "blockCategories": [
+    {
+      "key": "ali:plant_loot",
+      "type": "BLOCK",
+      "icon": "minecraft:diamond_hoe",
+      "hide": false,
+      "blocks": [
+        "#minecraft:crops"
+      ]
+    },
+    {
+      "key": "ali:block_loot",
+      "type": "BLOCK",
+      "icon": "minecraft:diamond_pickaxe",
+      "hide": false,
+      "blocks": []
+    }
+  ],
+  "entityCategories": [
+    {
+      "key": "ali:entity_loot",
+      "type": "ENTITY",
+      "icon": "minecraft:skeleton_skull",
+      "hide": false,
+      "entityTypes": []
+    }
+  ],
+  "gameplayCategories": [
+    {
+      "key": "ali:chest_loot",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:chest",
+      "hide": false,
+      "pattern": [
+        "^.*:chests/.*$"
+      ]
+    },
+    {
+      "key": "ali:fishing_loot",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:fishing_rod",
+      "hide": false,
+      "catalysts": [
         {
-            "key": "ali:block_loot",
-            "type": "BLOCK",
-            "icon": "gtceu:copper_pickaxe",
-            "hide": false,
-            "blocks": [
-                "#forge:ores",
-                "#forge:raw_ore_blocks",
-                "#tfc:clay_grass",
-                "#tfc:clay",
-                "#tfc:kaolin_clay",
-                "#tfc:crops",
-                "#tfc:wild_crops",
-                "#tfg:dead_crops",
-                "#minecraft:leaves",
-                "#forge:surface_rocks",
-                "#tfc:rock/raw",
-                "#forge:cobblestone",
-                "#tfc:rock/gravel",
-                "#tfg:bud_ore_indicators",
-                "#tfg:decorative_vases/generated",
-                "ad_astra:sky_stone",
-                "ad_astra:cheese_block",
-                "ad_astra:moon_cheese_ore",
-                "tfg:huge_quartz",
-                "tfg:halite",
-                "minecraft:basalt",
-                "minecraft:fern",
-                "minecraft:large_fern",
-                "minecraft:clay",
-                "minecraft:brown_mushroom_block",
-                "minecraft:red_mushroom_block",
-                "minecraft:shroomlight",
-                "tfg:plant/dry_grass",
-                "tfg:plant/red_oat_grass",
-                "tfc:plant/bluegrass",
-                "tfc:plant/bromegrass",
-                "tfc:plant/fountain_grass",
-                "tfc:plant/orchard_grass",
-                "tfc:plant/pampas_grass",
-                "tfc:plant/raddia_grass",
-                "tfc:plant/ryegrass",
-                "tfc:plant/scutch_grass",
-                "tfc:plant/switchgrass",
-                "tfc:plant/tall_fescue_grass",
-                "tfc:plant/timothy_grass",
-                "betterend:needlegrass",
-                "betterend:amber_grass",
-                "betterend:cave_grass",
-                "betterend:clawfern",
-                "betterend:globulagus",
-                "betterend:lutebus",
-                "betterend:orango",
-                "betterend:ruscus",
-                "betterend:lucernia_outer_leaves",
-                "betterend:selagine",
-                "betterend:bulb_moss",
-                "tfg:lunar_chorus_flower",
-                "minecraft:ice",
-                "minecraft:packed_ice",
-                "minecraft:blue_ice",
-                "tfc:sea_ice",
-                "ae2:flawless_budding_quartz",
-                "ae2:flawed_budding_quartz",
-                "ae2:chipped_budding_quartz",
-                "ae2:damaged_budding_quartz"
-            ]
+          "item": "minecraft:fishing_rod"
         }
-    ],
-    "entityCategories": [
+      ],
+      "pattern": [
+        "^.*:gameplay/fishing.*$"
+      ]
+    },
+    {
+      "key": "ali:archaeology_loot",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:decorated_pot",
+      "hide": false,
+      "catalysts": [
         {
-            "key": "ali:entity_loot",
-            "type": "ENTITY",
-            "icon": "minecraft:skeleton_skull",
-            "hide": false,
-            "entityTypes": []
+          "item": "minecraft:brush"
+        },
+        {
+          "item": "minecraft:suspicious_sand"
+        },
+        {
+          "item": "minecraft:suspicious_gravel"
         }
-    ],
-    "gameplayCategories": [
+      ],
+      "pattern": [
+        "^.*:archaeology/.*$"
+      ]
+    },
+    {
+      "key": "ali:hero_loot",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:emerald",
+      "hide": false,
+      "pattern": [
+        "^.*:gameplay/hero_of_the_village/.*$"
+      ]
+    },
+    {
+      "key": "ali:cat_morning_gift",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:phantom_membrane",
+      "hide": false,
+      "catalysts": [
         {
-            "key": "ali:chest_loot",
-            "type": "GAMEPLAY",
-            "icon": "lootr:lootr_chest",
-            "hide": false,
-            "pattern": [
-                "^.*:chests/.*$"
-            ]
-        },
-        {
-            "key": "ali:fishing_loot",
-            "type": "GAMEPLAY",
-            "icon": "tfc:metal/fishing_rod/copper",
-            "hide": false,
-            "catalysts": [
-                {
-                    "tag": "forge:fishing_rods"
-                }
-            ],
-            "pattern": [
-                "^.*:gameplay/fishing.*$"
-            ]
-        },
-        {
-            "key": "tfg:bartering_loot",
-            "type": "GAMEPLAY",
-            "icon": "minecraft:gold_ingot",
-            "hide": false,
-            "catalysts": [
-                {
-                    "item": "minecraft:gold_ingot"
-                },
-                {
-                    "item": "tfg:piglin_disguise"
-                }
-            ],
-            "pattern": [
-                "^minecraft:gameplay/piglin_bartering$"
-            ]
-        },
-        {
-            "key": "tfg:panning_loot",
-            "type": "GAMEPLAY",
-            "icon": "tfc:pan/empty",
-            "hide": false,
-            "catalysts": [
-                {
-                    "item": "tfc:pan/empty"
-                },
-                {
-                    "tag": "tfc:ore_deposits"
-                }
-            ],
-            "pattern": [
-                "^tfc:panning.*$"
-            ]
-        },
-        {
-            "key": "tfg:sluicing_loot",
-            "type": "GAMEPLAY",
-            "icon": "tfc:wood/sluice/oak",
-            "hide": false,
-            "catalysts": [
-                {
-                    "tag": "tfc:sluices"
-                },
-                {
-                    "tag": "tfc:ore_deposits"
-                }
-            ],
-            "pattern": [
-                "^tfc:sluicing.*$"
-            ]
+          "item": "minecraft:cat_spawn_egg"
         }
-    ],
-    "tradeCategories": [],
-    "disabledEntities": [],
-    "logMoreStatistics": false,
-    "showInGameNames": true
+      ],
+      "pattern": [
+        "^.*:gameplay/cat_morning_gift.*$"
+      ]
+    },
+    {
+      "key": "ali:piglin_bartering",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:gold_ingot",
+      "hide": false,
+      "catalysts": [
+        {
+          "item": "minecraft:piglin_spawn_egg"
+        },
+        {
+          "item": "minecraft:gold_ingot"
+        }
+      ],
+      "pattern": [
+        "^.*:gameplay/piglin_bartering.*$"
+      ]
+    },
+    {
+      "key": "ali:sniffer_digging",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:sniffer_egg",
+      "hide": false,
+      "catalysts": [
+        {
+          "item": "minecraft:sniffer_spawn_egg"
+        }
+      ],
+      "pattern": [
+        "^.*:gameplay/sniffer_digging.*$"
+      ]
+    },
+    {
+      "key": "ali:gameplay_loot",
+      "type": "GAMEPLAY",
+      "icon": "minecraft:compass",
+      "hide": false,
+      "pattern": [
+        ".*"
+      ]
+    }
+  ],
+  "tradeCategories": [
+    {
+      "key": "ali:trade_loot",
+      "type": "TRADE",
+      "icon": "minecraft:emerald_block",
+      "hide": false,
+      "pattern": [
+        ".*"
+      ]
+    }
+  ],
+  "disabledEntities": [],
+  "defaultBlockLootConditions": [
+    "minecraft:survives_explosion"
+  ],
+  "defaultBlockLootFunctions": [
+    "minecraft:explosion_decay"
+  ],
+  "ignoredPredicateConditions": [
+    "minecraft:random_chance",
+    "minecraft:random_chance_with_looting",
+    "minecraft:table_bonus",
+    "minecraft:survives_explosion"
+  ],
+  "entityLootTables": {},
+  "tooltipColors": {
+    "text": "gold",
+    "value": "aqua",
+    "error": "red",
+    "branch": "dark_gray",
+    "secondary": "gray",
+    "levels": [
+      "green",
+      "yellow",
+      "light_purple",
+      "blue",
+      "red",
+      "gold"
+    ]
+  },
+  "spawnInfo": {
+    "entities": [],
+    "whitelist": false
+  },
+  "logMoreStatistics": false,
+  "showInGameNames": true,
+  "hideDefaultBlockLoot": true,
+  "showUnboundedGlobalLootModifiers": false,
+  "showEntitiesWithoutLoot": false,
+  "showCharts": true
 }

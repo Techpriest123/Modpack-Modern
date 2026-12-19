@@ -3,13 +3,17 @@
   "bgColor": "#1A1A1A",
   "panelColor": "#252525",
   "textColor": "#FFFFFF",
+  "textMutedColor": "#AAAAAA",
+  "borderColor": "#2E75B6",
+  "successColor": "#57C07A",
+  "warningColor": "#D8A43C",
+  "errorColor": "#D05656",
   "compactMode": false,
   "showTooltips": true,
   "showBorders": true,
   "wallpaper": "",
   "uiStyle": "DARK",
   "bundleId": "",
-  "paradeMode": "NONE",
   "slideshowMode": false,
   "slideshowSource": "BUILTIN"
 }

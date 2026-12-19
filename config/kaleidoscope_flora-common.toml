@@ -1,0 +1,12 @@
+
+#效果配置
+[Effects]
+	#全部花饮效果时长的倍率，1.0 为正常。
+	#Multiplier for all drink effect durations, 1.0 is normal
+	#Range: 0.25 ~ 4.0
+	effectDurationMultiplier = 1.0
+	#光环类效果范围的倍率，影响困倦、凋零光环、凝视与消隐。
+	#Multiplier for aura effect ranges
+	#Range: 0.25 ~ 3.0
+	auraRangeMultiplier = 1.0
+
