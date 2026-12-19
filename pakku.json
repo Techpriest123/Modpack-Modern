@@ -18,11 +18,11 @@
         "!defaultconfigs/tfc-server.toml",
         "!defaultconfigs/ftbranks/ranks.snbt",
         "!config/ftbbackups2.json",
-	"!kubejs/node_modules/**",
-	"!config/jei/world/**",
-	"!config/gregtech/terminal/**",
-	"!config/AppliedEnergistics2/items.csv",
-	"!config/stellarcore_stitcher_cache_*.dat"
+        "!kubejs/node_modules/**",
+        "!config/jei/world/**",
+        "!config/gregtech/terminal/**",
+        "!config/AppliedEnergistics2/items.csv",
+        "!config/stellarcore_stitcher_cache_*.dat"
     ],
     "client_overrides": [
         "resourcepacks",

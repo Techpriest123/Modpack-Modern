@@ -3,8 +3,8 @@
   "type": "tfc:disc_vein",
   "config": {
     "height": 8,
-    "size": 28,
-    "rarity": 280,
+    "size": 56,
+    "rarity": 560,
     "density": 0.35,
     "min_y": 0,
     "max_y": 100,
@@ -78,9 +78,9 @@
       }
     ],
     "indicator": {
-      "rarity": 15,
+      "rarity": 30,
       "depth": 50,
-      "underground_rarity": 40,
+      "underground_rarity": 80,
       "underground_count": 200,
       "blocks": [
         {

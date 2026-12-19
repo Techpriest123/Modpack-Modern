@@ -9,7 +9,7 @@
     "min_slant": 0,
     "max_slant": 4,
     "sign": 0,
-    "rarity": 350,
+    "rarity": 700,
     "density": 0.35,
     "min_y": -20,
     "max_y": 50,
@@ -97,9 +97,9 @@
       }
     ],
     "indicator": {
-      "rarity": 20,
+      "rarity": 40,
       "depth": 15,
-      "underground_rarity": 40,
+      "underground_rarity": 80,
       "underground_count": 200,
       "blocks": [
         {
